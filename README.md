@@ -26,3 +26,17 @@
 | [**Pocket-ledger-erp**](https://github.com/Aditthan-07/Pocket-ledger-erp) | Order-to-Audit ERP | FastAPI, React, TypeScript, SQL | Bilingual snack-manufacturing ERP with GST compliance, BOM yield audits & immutable stock ledger |
 | [**MarketPulse**](https://github.com/Aditthan-07/MarketPulse-QCommerce-Analytics) | Unit Economics Analytics | Python, Pandas, Jupyter | Quick-Commerce dark-store analytics across 42K orders, 18-store CM3 P&L & A/B pricing tests |
 | [**AgriVision TN**](https://github.com/Aditthan-07/Agrivision-TN) | Precision Agri-AI | FastAPI, Next.js, MobileNetV2, GBDT | Crop yield modeling ($R^2 \approx 0.97$), leaf pathology detection & advisory across 38 TN districts |
+
+---
+
+## Applied AI Research Spotlight
+
+- **Pixel Truth: Dual-Transformer Ensemble with Local Texture and Frequency Saliency for Synthetic Media Attribution** — Fuses spatial Swin Transformer patches with frequency-domain DCT/FFT Vision Transformer features and Grad-CAM attribution maps to harden deepfake detectors against JPEG re-compression and post-processing.
+
+---
+
+## Tech Stack
+
+<p align="center">
+  <img src="tech_stack.svg" width="100%" alt="Aditthan Core Tech Stack" />
+</p>
