@@ -1,0 +1,24 @@
+name: Verify Profile Assets
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-markdown-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify local SVG and LICENSE references exist
+        run: |
+          python -c "
+          from pathlib import Path
+          import re
+          readme = Path('README.md').read_text(encoding='utf-8')
+          assert Path('LICENSE').is_file(), 'Missing LICENSE'
+          imgs = re.findall(r'src=\"([^\"]+\.svg)\"', readme)
+          assert imgs, 'No local SVG assets referenced'
+          for rel in imgs:
+              assert Path(rel).is_file(), f'Missing asset: {rel}'
+          print(f'Verified {len(imgs)} profile SVG references and LICENSE cleanly.')
+          "
