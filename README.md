@@ -40,3 +40,28 @@
 <p align="center">
   <img src="tech_stack.svg" width="100%" alt="Aditthan Core Tech Stack" />
 </p>
+
+---
+
+<p align="center">
+  <img src="quote_card.svg" width="100%" alt="Engineering builds the product. Business scales the impact." />
+</p>
+
+---
+
+## Connect With Me
+
+<p align="left">
+  <a href="https://aditthanjk.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-aditthanjk.vercel.app-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/aditthan-jk/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:aditthanjeganathan067@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/Aditthan-07" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Aditthan--07-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
