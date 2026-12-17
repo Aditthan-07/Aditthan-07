@@ -7,34 +7,12 @@
   <img src="https://octodex.github.com/images/daftpunktocat-thomas.gif" width="35%" alt="Cyber Cat Robot" />
 </p>
 
-<p align="center">
-  <img src="about_card.svg" width="100%" alt="About Aditthan J K" />
-</p>
-
-### Core Tech Stack
-
-<p align="center">
-  <img src="tech_stack.svg" width="100%" alt="Tech Stack" />
-</p>
-
 ---
 
 <!-- Simple Business + Tech Philosophy Quote Card -->
 <p align="center">
   <img src="quote_card.svg" width="100%" alt="Engineering builds the product. Business scales the impact." />
 </p>
-
----
-## Featured AI & Engineering Projects
-
-| Project | Domain | Highlights |
-| :--- | :--- | :--- |
-| [Rag-CLI](https://github.com/Aditthan-07/Rag-CLI) | Applied AI / Search | Hybrid BM25 + TF-IDF RRF semantic retrieval CLI with offline embeddings |
-| [Pixel-Truth](https://github.com/Aditthan-07/Pixel-Truth) | Computer Vision | Ensemble ViT deepfake detector with Grad-CAM heatmap explainability |
-| [Proof-Checking](https://github.com/Aditthan-07/Proof-Checking) | Multimodal Forensics | Fuses ELA + PyTorch CNN image forensics with SentenceTransformer text checks |
-| [EquiLedger](https://github.com/Aditthan-07/EquiLedger-Expense-Engine) | Backend / Fintech | Integer-minor-unit group expense splitting and minimum-cash-flow settlement |
-| [Pocket-Ledger ERP](https://github.com/Aditthan-07/Pocket-ledger-erp) | Enterprise / ERP | Order-to-audit GST prototype with integer-paisa accounting & bilingual UI |
-| [MarketPulse](https://github.com/Aditthan-07/MarketPulse-QCommerce-Analytics) | Product Analytics | Quick-commerce dark-store unit economics, CM3 P&L & A/B pricing analysis |
 
 ---
 ## Contribution Activity
