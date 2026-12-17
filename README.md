@@ -7,6 +7,16 @@
   <img src="https://octodex.github.com/images/daftpunktocat-thomas.gif" width="35%" alt="Cyber Cat Robot" />
 </p>
 
+<p align="center">
+  <img src="about_card.svg" width="100%" alt="About Aditthan J K" />
+</p>
+
+### Core Tech Stack
+
+<p align="center">
+  <img src="tech_stack.svg" width="100%" alt="Tech Stack" />
+</p>
+
 ---
 
 <!-- Simple Business + Tech Philosophy Quote Card -->
